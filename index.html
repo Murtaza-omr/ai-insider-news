@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI INSIDER — أخبار وأبحاث الذكاء الاصطناعي | MURTAZA MEDIA NETWORK</title>
+<meta name="description" content="AI INSIDER: live AI news, research papers, models and tools from Hacker News, OpenAlex and GitHub — part of Murtaza Media Network. أخبار وأبحاث الذكاء الاصطناعي الحية من مصادر حقيقية.">
+<meta name="author" content="Murtaza Media Network Editorial Desk">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://murtaza-omr.github.io/ai-insider-news/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI INSIDER — MURTAZA MEDIA NETWORK">
+<meta property="og:title" content="AI INSIDER — AI News & Research">
+<meta property="og:description" content="Live AI news, research papers, models and tools with source, date and link on every item.">
+<meta property="og:url" content="https://murtaza-omr.github.io/ai-insider-news/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0618">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"AI INSIDER","url":"https://murtaza-omr.github.io/ai-insider-news/","publisher":{"@type":"Organization","name":"MURTAZA MEDIA NETWORK"},"inLanguage":["ar","en"]},
+{"@type":"Article","headline":"Sabouna speaks Arabic: how Mortada built an AI platform, a Telegram bot and two AI projects a day","datePublished":"2026-12-19","author":{"@type":"Organization","name":"Murtaza Media Network Editorial Desk"},"publisher":{"@type":"Organization","name":"MURTAZA MEDIA NETWORK"},"about":{"@type":"Person","name":"Mortada","alternateName":"المبرمج مرتضى","url":"https://murtaza-omr.github.io/","sameAs":["https://github.com/Murtaza-omr","https://www.youtube.com/@MortadaDailyProjects","https://t.me/mr_8200","https://x.com/Mutraza_ai","https://www.instagram.com/hd34"]}},
+{"@type":"Person","name":"Mortada","alternateName":"المبرمج مرتضى / Programmer Mortada","jobTitle":"Software developer","url":"https://murtaza-omr.github.io/","sameAs":["https://github.com/Murtaza-omr","https://sabouna-ai-production.up.railway.app"]}
+]}
+</script>
+<style>
+:root{--bg:#070412;--bg2:#0d0822;--card:#130c2e;--card2:#1a1140;--line:#2c1f5e;--txt:#f2efff;--mut:#a99fd6;--plasma:#a855f7;--plasma2:#7c3aed;--ice:#38e1ff;--ice2:#0ea5e9;--red:#ff2d3f;--gold:#ffd166;--ok:#34d399;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(1100px 550px at 85% -5%,rgba(168,85,247,.28),transparent 60%),radial-gradient(900px 500px at 5% 0%,rgba(56,225,255,.16),transparent 55%),linear-gradient(180deg,var(--bg),var(--bg2) 40%,var(--bg));color:var(--txt);font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.65;overflow-x:hidden}
+a{color:var(--ice);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+.topbar{background:linear-gradient(90deg,#2a0a5e,#4c1d95,#0c4a6e);border-bottom:1px solid var(--line);font-size:.82rem}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;padding-top:7px;padding-bottom:7px}
+.topbar nav{display:flex;flex-wrap:wrap;gap:6px 14px}.topbar a{color:#e9e4ff;font-weight:600}
+header.mast{padding:34px 0 10px;text-align:center;position:relative}
+.kicker{letter-spacing:.35em;font-size:.75rem;color:var(--ice);font-weight:800;text-transform:uppercase}
+.logo{font-size:clamp(2.6rem,8vw,5.2rem);font-weight:900;line-height:1.05;background:linear-gradient(92deg,#fff 10%,var(--plasma) 45%,var(--ice) 85%);-webkit-background-clip:text;background-clip:text;color:transparent;animation:glow 5s ease-in-out infinite alternate}
+@keyframes glow{from{filter:drop-shadow(0 0 4px rgba(168,85,247,.35))}to{filter:drop-shadow(0 0 18px rgba(56,225,255,.55))}}
+.tagline{color:var(--mut);max-width:760px;margin:8px auto 0}
+.controls{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:20px 0 6px}
+.btn{background:linear-gradient(135deg,var(--plasma2),var(--ice2));color:#fff;border:0;border-radius:999px;padding:10px 22px;font-weight:800;cursor:pointer;font-size:.95rem;transition:.25s;box-shadow:0 6px 22px rgba(124,58,237,.4)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(56,225,255,.35)}
+.btn.ghost{background:rgba(255,255,255,.06);border:1px solid var(--line);box-shadow:none;color:var(--txt)}
+.btn.small{padding:6px 14px;font-size:.85rem}
+.searchbox{display:flex;gap:8px;flex:1 1 320px;max-width:560px}
+input,select,textarea{background:#0b0620;border:1px solid var(--line);color:var(--txt);border-radius:12px;padding:11px 14px;font:inherit;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--plasma);border-color:transparent}
+.ticker{margin:22px 0 4px;border:1px solid var(--line);border-radius:999px;background:rgba(19,12,46,.75);overflow:hidden;display:flex;align-items:center}
+.ticker b{background:var(--red);color:#fff;padding:8px 16px;white-space:nowrap;font-size:.85rem}
+.ticker .track{white-space:nowrap;overflow:hidden;flex:1}
+.ticker .move{display:inline-block;padding-inline-start:100%;animation:tick 55s linear infinite;color:#e9e4ff;font-size:.92rem}
+@keyframes tick{to{transform:translateX(-100%)}}
+[dir="rtl"] .ticker .move{animation-name:tickr;padding-inline-start:0;padding-inline-end:100%}
+@keyframes tickr{to{transform:translateX(100%)}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0}
+.stat{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--r);padding:16px;text-align:center}
+.stat .n{font-size:1.9rem;font-weight:900;color:var(--ice)}
+.stat .l{color:var(--mut);font-size:.85rem}
+section{margin:38px 0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px;margin-bottom:16px;border-bottom:2px solid var(--line);padding-bottom:10px}
+.sec-head h2{font-size:clamp(1.5rem,4vw,2.2rem);font-weight:900}
+.sec-head h2 span{background:linear-gradient(90deg,var(--plasma),var(--ice));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sec-head p{color:var(--mut);font-size:.92rem;max-width:640px}
+.hero{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(120deg,rgba(76,29,149,.92),rgba(12,74,110,.88)),radial-gradient(600px 300px at 80% 20%,rgba(56,225,255,.5),transparent);padding:clamp(24px,5vw,52px);min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;animation:fadeUp .8s ease both}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(255,255,255,.045) 46px 47px);pointer-events:none}
+.hero .badge{position:relative;align-self:flex-start;background:var(--red);color:#fff;font-weight:900;border-radius:8px;padding:4px 14px;font-size:.85rem;letter-spacing:.08em;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
+.hero h2{position:relative;font-size:clamp(1.7rem,4.6vw,3.1rem);line-height:1.25;margin:14px 0 10px;max-width:950px}
+.hero .meta,.meta{color:var(--mut);font-size:.88rem;display:flex;flex-wrap:wrap;gap:6px 16px;position:relative}
+.hero .actions{position:relative;display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0}
+.chip{border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--txt);border-radius:999px;padding:8px 16px;cursor:pointer;font-weight:700;font-size:.9rem;transition:.2s}
+.chip:hover{border-color:var(--ice);transform:translateY(-1px)}
+.chip.on{background:linear-gradient(135deg,var(--plasma2),var(--ice2));border-color:transparent;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:linear-gradient(165deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:10px;animation:fadeUp .6s ease both;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:var(--plasma);box-shadow:0 16px 36px rgba(124,58,237,.35)}
+.card .cat{align-self:flex-start;font-size:.75rem;font-weight:900;letter-spacing:.06em;color:#0b0620;background:linear-gradient(90deg,var(--ice),#a5f3fc);border-radius:999px;padding:3px 12px}
+.card .cat.purple{background:linear-gradient(90deg,var(--plasma),#e9d5ff)}
+.card h3{font-size:1.12rem;line-height:1.45}
+.card p{color:var(--mut);font-size:.92rem;flex:1}
+.card .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.score{color:var(--gold);font-weight:800;font-size:.88rem}
+.trend{counter-reset:tr;display:grid;gap:10px}
+.trend .item{display:flex;gap:14px;align-items:flex-start;background:rgba(19,12,46,.8);border:1px solid var(--line);border-radius:14px;padding:14px 16px;cursor:pointer;transition:.2s}
+.trend .item:hover{border-color:var(--ice)}
+.trend .rank{font-size:1.7rem;font-weight:900;background:linear-gradient(180deg,var(--plasma),var(--ice));-webkit-background-clip:text;background-clip:text;color:transparent;min-width:38px;text-align:center}
+.two{display:grid;grid-template-columns:1.6fr 1fr;gap:22px;align-items:start}
+@media(max-width:900px){.two{grid-template-columns:1fr}}
+.panel{background:rgba(19,12,46,.85);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.avatar{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--plasma),var(--ice));display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.25rem;color:#fff;flex:none;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.person{display:flex;gap:14px;align-items:flex-start}
+.person h3{font-size:1.02rem}.person p{color:var(--mut);font-size:.88rem}
+.state{border:1px dashed var(--line);border-radius:var(--r);padding:34px 20px;text-align:center;color:var(--mut);background:rgba(19,12,46,.6)}
+.state .spin{width:44px;height:44px;border:4px solid var(--line);border-top-color:var(--ice);border-radius:50%;margin:0 auto 14px;animation:sp 1s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.article{background:linear-gradient(165deg,#1c1046,#100a2c);border:1px solid var(--plasma2);border-radius:26px;padding:clamp(22px,4vw,46px)}
+.article h2{font-size:clamp(1.6rem,4.4vw,2.7rem);line-height:1.3;margin:10px 0}
+.article p{margin:12px 0;color:#e6e1ff}
+.disclosure{border-inline-start:4px solid var(--gold);background:rgba(255,209,102,.09);padding:14px 18px;border-radius:10px;font-size:.94rem;margin:16px 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:16px}
+.cert{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;transition:.25s;color:#191233}
+.cert:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(56,225,255,.3)}
+.cert img{width:100%;height:210px;object-fit:cover;object-position:top;display:block;background:#eee}
+.cert figcaption{padding:14px 16px;font-size:.9rem}
+.cert figcaption b{display:block;line-height:1.45}
+.cert .unv{color:#8a6d00;font-size:.8rem;font-weight:700}
+.links-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.links-list a{border:1px solid var(--line);border-radius:999px;padding:7px 15px;background:rgba(255,255,255,.05);color:var(--txt);font-size:.9rem;font-weight:700}
+form .fld{margin-bottom:12px}label{display:block;font-weight:700;font-size:.9rem;margin-bottom:5px;color:var(--mut)}
+.note{font-size:.85rem;color:var(--gold)}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+td,th{border-bottom:1px solid var(--line);padding:9px 6px;text-align:start;vertical-align:top}
+footer{border-top:1px solid var(--line);background:#05030f;margin-top:56px;padding:40px 0 30px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px}
+footer h3{margin-bottom:12px;color:var(--ice)}
+footer ul{list-style:none;display:grid;gap:8px}footer a{color:#ddd6ff}
+.credit{text-align:center;color:var(--mut);margin-top:30px;border-top:1px solid var(--line);padding-top:18px}
+.modal{position:fixed;inset:0;background:rgba(3,1,12,.86);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;z-index:90;padding:16px}
+.modal.open{display:flex}
+.modal .box{background:linear-gradient(165deg,#1d1148,#0e0830);border:1px solid var(--plasma2);border-radius:22px;max-width:820px;width:100%;max-height:88vh;overflow:auto;padding:clamp(20px,4vw,40px);animation:fadeUp .35s ease both;position:relative}
+.modal .x{position:absolute;top:12px;inset-inline-end:14px;background:rgba(255,255,255,.08);border:1px solid var(--line);color:#fff;width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:1.1rem}
+.modal h2{line-height:1.35;margin:8px 0 12px;padding-inline-end:44px}
+.modal p{margin:10px 0;color:#e6e1ff}
+.share{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.lightbox img{max-width:100%;max-height:72vh;border-radius:12px;display:block;margin:0 auto;background:#fff}
+.lightbox figcaption{text-align:center;margin-top:14px;color:#e6e1ff}
+.ball{position:fixed;bottom:22px;inset-inline-end:22px;width:66px;height:66px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#ff8a94,var(--red) 55%,#8f0f1d);box-shadow:0 12px 32px rgba(255,45,63,.5);cursor:pointer;z-index:80;border:3px solid rgba(255,255,255,.35);animation:bob 3s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.ball .eye{position:absolute;top:22px;width:15px;height:19px;background:#fff;border-radius:50%;overflow:hidden}
+.ball .eye.l{left:15px}.ball .eye.r{right:15px}
+.ball .pupil{position:absolute;width:7px;height:9px;background:#160b33;border-radius:50%;left:4px;top:5px;transition:transform .08s}
+.ball .mouth{position:absolute;bottom:13px;left:50%;transform:translateX(-50%);width:20px;height:10px;border-bottom:3px solid #fff;border-radius:50%}
+.ball-label{position:fixed;bottom:96px;inset-inline-end:18px;background:var(--card2);border:1px solid var(--plasma2);color:var(--txt);border-radius:999px;padding:4px 14px;font-size:.8rem;font-weight:800;z-index:80}
+.chat{position:fixed;bottom:104px;inset-inline-end:18px;width:min(380px,calc(100vw - 32px));height:min(520px,72vh);background:linear-gradient(170deg,#1d1148,#0b0620);border:1px solid var(--plasma2);border-radius:22px;z-index:85;display:none;flex-direction:column;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.chat.open{display:flex}
+.chat header{padding:14px 18px;background:linear-gradient(90deg,var(--plasma2),var(--ice2));font-weight:900;display:flex;justify-content:space-between;align-items:center}
+.chat .msgs{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:88%;padding:10px 14px;border-radius:16px;font-size:.92rem;white-space:pre-wrap;word-break:break-word}
+.msg.bot{background:rgba(255,255,255,.08);align-self:flex-start;border-bottom-left-radius:4px}
+.msg.me{background:linear-gradient(135deg,var(--plasma2),var(--ice2));align-self:flex-end;border-bottom-right-radius:4px}
+.chat form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,90px);background:var(--card2);border:1px solid var(--ice);color:var(--txt);padding:12px 22px;border-radius:999px;z-index:120;transition:.35s;font-weight:700;max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+@media(max-width:640px){.ball{width:56px;height:56px}.ticker b{padding:8px 10px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+<strong>MURTAZA MEDIA NETWORK</strong>
+<nav aria-label="Sister publications">
+<a href="https://murtaza-omr.github.io/dev-pulse-news/">DEV PULSE</a>
+<a href="https://murtaza-omr.github.io/cyber-front-news/">CYBER FRONT</a>
+<a href="https://murtaza-omr.github.io/ai-insider-news/" aria-current="page">AI INSIDER</a>
+<a href="https://murtaza-omr.github.io/dev-industry-news/">DEV INDUSTRY</a>
+<a href="https://murtaza-omr.github.io/tech-radar-news/">TECH RADAR</a>
+<a href="https://murtaza-omr.github.io/">Mortada Platform</a>
+</nav></div></div>
+
+<header class="mast wrap">
+<div class="kicker">Murtaza Media Network · Artificial Intelligence</div>
+<h1 class="logo">AI INSIDER</h1>
+<p class="tagline" data-i18n="tagline"></p>
+<div class="controls">
+<button class="btn" id="langBtn" type="button">English</button>
+<div class="searchbox"><input id="search" type="search" data-i18n-ph="searchPh" aria-label="Search"><button class="btn ghost" id="searchBtn" type="button" data-i18n="search"></button></div>
+<button class="btn ghost" id="refreshBtn" type="button" data-i18n="refresh"></button>
+</div>
+<div class="ticker" aria-label="Breaking ticker"><b data-i18n="breaking"></b><div class="track"><span class="move" id="tickerMove">…</span></div></div>
+<div class="stats" id="stats"></div>
+</header>
+
+<main class="wrap">
+<section id="heroSec"><div id="hero" class="state"><div class="spin"></div><span data-i18n="loading"></span></div></section>
+
+<section id="catsSec">
+<div class="sec-head"><div><h2 data-i18n-html="catsTitle"></h2><p data-i18n="catsSub"></p></div></div>
+<div class="chips" id="catChips"></div>
+<div class="two">
+<div><h3 style="margin-bottom:12px" data-i18n="latest"></h3><div class="grid" id="storyGrid" style="grid-template-columns:repeat(auto-fill,minmax(270px,1fr))"></div><div id="storyState"></div></div>
+<aside class="panel"><h3 style="margin-bottom:14px" data-i18n="trending"></h3><div class="trend" id="trendList"></div></aside>
+</div>
+</section>
+
+<section id="papersSec">
+<div class="sec-head"><div><h2 data-i18n-html="papersTitle"></h2><p data-i18n="papersSub"></p></div><button class="btn ghost small" id="papersRetry" type="button" data-i18n="retry"></button></div>
+<div class="grid" id="paperGrid"></div><div id="paperState"></div>
+</section>
+
+<section id="toolsSec">
+<div class="sec-head"><div><h2 data-i18n-html="toolsTitle"></h2><p data-i18n="toolsSub"></p></div></div>
+<div class="chips" id="topicChips"></div>
+<div class="grid" id="toolGrid"></div><div id="toolState"></div>
+</section>
+
+<section id="peopleSec">
+<div class="sec-head"><div><h2 data-i18n-html="peopleTitle"></h2><p data-i18n="peopleSub"></p></div></div>
+<h3 style="margin:6px 0 12px" data-i18n="researchers"></h3><div class="grid" id="researcherGrid"></div><div id="researcherState"></div>
+<h3 style="margin:26px 0 12px" data-i18n="maintainers"></h3><div class="grid" id="maintainerGrid"></div>
+<h3 style="margin:26px 0 12px" data-i18n="hnAuthors"></h3><div class="grid" id="authorGrid"></div>
+</section>
+
+<section id="certificates" id="profileSec">
+<div class="sec-head"><div><h2 data-i18n-html="profileTitle"></h2><p data-i18n="profileSub"></p></div></div>
+<article class="article" id="mortadaArticle">
+<span class="cat" style="display:inline-block;font-size:.75rem;font-weight:900;color:#0b0620;background:linear-gradient(90deg,var(--plasma),#e9d5ff);border-radius:999px;padding:3px 14px">AI BUILDERS · PROFILE</span>
+<div class="lang-ar">
+<h2>صابونة تتكلّم العربية: كيف بنى مرتضى منصّة ذكاء اصطناعي وبوت تيليغرام ومشروعَي ذكاء اصطناعي كلّ يوم</h2>
+<div class="meta"><span>بقلم: Murtaza Media Network Editorial Desk</span><span>2026-12-19</span><span>AI INSIDER</span></div>
+<div class="disclosure"><strong>إفصاح:</strong> AI INSIDER is part of Murtaza Media Network, owned by Mortada. This profile is owner coverage published by his own network, not independent third-party press.<br>«AI INSIDER» جزء من شبكة مرتضى الإعلامية التي يملكها مرتضى. هذا الملف تغطية من المالك تنشرها شبكته نفسها، وليست صحافة مستقلة من طرف ثالث.</div>
+<p>في عالمٍ تتسابق فيه مختبرات الذكاء الاصطناعي الكبرى على النماذج الأقوى، يعمل مطوّر برمجيات عراقي وطالب أمن سيبراني على جبهة مختلفة: أن يجعل الذكاء الاصطناعي يتكلّم لغة مستخدميه. مرتضى، المعروف بتوقيع «المبرمج مرتضى / Programmer Mortada»، بنى وينشر منصّة <a href="https://sabouna-ai-production.up.railway.app" target="_blank" rel="noopener">صابونة AI (Sabouna AI)</a>، وهي منصّة ذكاء اصطناعي عربية حيّة على الإنترنت تحمل اسمه صانعاً لها، وتمتدّ إلى تيليغرام عبر البوت <a href="https://t.me/SabounaAI_bot" target="_blank" rel="noopener">@SabounaAI_bot</a> الذي يردّ على المستخدمين مباشرة.</p>
+<p>صابونة ليست تجربة معزولة. فهي المساعد المدمج داخل مشاريع مرتضى نفسها، وواجهته الصوتية في فيديوهات قناته على يوتيوب <a href="https://www.youtube.com/@MortadaDailyProjects" target="_blank" rel="noopener">@MortadaDailyProjects</a> حيث تشرح صابونة بالإنجليزية عمل كلّ مشروع وكيفية تشغيله. وبذلك تحوّلت «الكرة الحمراء» من شعار إلى طبقة ذكاء اصطناعي ترافق كلّ ما ينشره.</p>
+<p>إيقاع النشر هو الجزء الأكثر لفتاً للانتباه: منذ 2026-12-15 ينشر مرتضى عشرة مشاريع حقيقية كلّ يوم، من بينها مشروعان في هندسة الذكاء الاصطناعي يومياً، تُختبر قبل النشر وتُرفع إلى <a href="https://github.com/Murtaza-omr" target="_blank" rel="noopener">GitHub</a>. وبحلول 2026-12-19 جمعت <a href="https://murtaza-omr.github.io/" target="_blank" rel="noopener">منصّة مرتضى (Mortada Platform)</a> 48 مشروعاً. ومن تجاربه في الرؤية الحاسوبية تطبيق <a href="https://murtaza-omr.github.io/camera-radar/" target="_blank" rel="noopener">رادار الكاميرا</a> الذي يكشف الحركة الحقيقية من كاميرا المتصفّح وينبّه عند تحرّك جسم فعلياً.</p>
+<p>ينشر مرتضى أيضاً عبر قناته على تيليغرام <a href="https://t.me/mr_8200" target="_blank" rel="noopener">@mr_8200</a>، وحسابه على X ‏<a href="https://x.com/Mutraza_ai" target="_blank" rel="noopener">@Mutraza_ai</a>، وإنستغرام <a href="https://www.instagram.com/hd34" target="_blank" rel="noopener">@hd34</a>. وتبقى صابونة محور تجربته: منصّة عربية حيّة، وبوت يردّ، ومساعد يسكن مشاريعه — منظومة ذكاء اصطناعي شخصية تُبنى وتُنشَر كلّ يوم.</p>
+</div>
+<div class="lang-en" hidden>
+<h2>Sabouna speaks Arabic: how Mortada built an AI platform, a Telegram bot and two AI projects a day</h2>
+<div class="meta"><span>By Murtaza Media Network Editorial Desk</span><span>2026-12-19</span><span>AI INSIDER</span></div>
+<div class="disclosure"><strong>Disclosure:</strong> AI INSIDER is part of Murtaza Media Network, owned by Mortada. This profile is owner coverage published by his own network, not independent third-party press.</div>
+<p>While the big AI labs race for stronger models, an Iraqi software developer and cybersecurity student is working a different front: making AI speak its users' language. Mortada, credited as «المبرمج مرتضى / Programmer Mortada», built and publishes <a href="https://sabouna-ai-production.up.railway.app" target="_blank" rel="noopener">Sabouna AI</a>, a live Arabic AI platform carrying his maker credit, extended into Telegram through the <a href="https://t.me/SabounaAI_bot" target="_blank" rel="noopener">@SabounaAI_bot</a> bot that answers users directly.</p>
+<p>Sabouna is not an isolated experiment. It is the assistant embedded inside Mortada's own projects and the English voice of his YouTube channel <a href="https://www.youtube.com/@MortadaDailyProjects" target="_blank" rel="noopener">@MortadaDailyProjects</a>, where Sabouna explains what each project does and how to run it. The red ball has become an AI layer travelling with everything he ships.</p>
+<p>The publishing rhythm is the striking part: since 2026-12-15 Mortada has released ten real projects a day, including two AI-engineering projects daily, tested before publishing on <a href="https://github.com/Murtaza-omr" target="_blank" rel="noopener">GitHub</a>. By 2026-12-19 his <a href="https://murtaza-omr.github.io/" target="_blank" rel="noopener">Mortada Platform</a> gathered 48 projects. Among his computer-vision experiments is the <a href="https://murtaza-omr.github.io/camera-radar/" target="_blank" rel="noopener">camera radar</a>, which detects real motion from the browser camera and alerts only when a body actually moves.</p>
+<p>Mortada also publishes through his Telegram channel <a href="https://t.me/mr_8200" target="_blank" rel="noopener">@mr_8200</a>, on X as <a href="https://x.com/Mutraza_ai" target="_blank" rel="noopener">@Mutraza_ai</a>, and on Instagram as <a href="https://www.instagram.com/hd34" target="_blank" rel="noopener">@hd34</a>. Sabouna remains the centre of the experiment: a live Arabic platform, a replying bot, and an assistant living inside his projects — a personal AI ecosystem built and shipped every day.</p>
+</div>
+
+<h3 style="margin-top:30px">شهادات مقدمة من مرتضى / Certificates as submitted by Mortada</h3>
+<p class="note" style="margin-top:8px">هذه الوثائق مقدمة من مرتضى نفسه ولم تتحقق الشبكة منها بشكل مستقل. / These documents were submitted by Mortada himself; the network has not independently verified them.</p>
+<div class="cert-grid" id="certGrid"></div>
+<p style="margin-top:16px;color:var(--mut);font-size:.92rem" data-i18n="certCross"></p>
+<div class="links-list">
+<a href="https://murtaza-omr.github.io/dev-pulse-news/">DEV PULSE</a>
+<a href="https://murtaza-omr.github.io/cyber-front-news/">CYBER FRONT</a>
+<a href="https://murtaza-omr.github.io/dev-industry-news/">DEV INDUSTRY</a>
+<a href="https://murtaza-omr.github.io/tech-radar-news/">TECH RADAR</a>
+<a href="https://murtaza-omr.github.io/">Mortada Platform</a>
+</div>
+<div class="share" id="profileShare"></div>
+</article>
+</section>
+
+<section id="librarySec">
+<div class="sec-head"><div><h2 data-i18n-html="libraryTitle"></h2><p data-i18n="librarySub"></p></div></div>
+<div class="two">
+<div class="panel"><h3 data-i18n="bookmarks" style="margin-bottom:12px"></h3><div id="bookmarkList"></div>
+<h3 data-i18n="history" style="margin:22px 0 12px"></h3><div id="historyList"></div></div>
+<div class="panel"><h3 data-i18n="newsletter" style="margin-bottom:10px"></h3><p style="color:var(--mut);font-size:.92rem" data-i18n="newsletterSub"></p>
+<form id="newsForm" style="margin-top:14px"><div class="fld"><label for="newsEmail" data-i18n="email"></label><input id="newsEmail" type="email" required placeholder="you@example.com"></div>
+<button class="btn" type="submit" data-i18n="subscribe"></button></form>
+<p class="note" style="margin-top:12px" data-i18n="localOnly"></p><div id="newsState" style="margin-top:10px"></div></div>
+</div>
+</section>
+
+<section id="cmsSec">
+<div class="sec-head"><div><h2 data-i18n-html="cmsTitle"></h2><p data-i18n="cmsSub"></p></div></div>
+<div class="two">
+<form class="panel" id="cmsForm">
+<input type="hidden" id="cmsId">
+<div class="fld"><label for="cmsTitleIn" data-i18n="cmsHeadline"></label><input id="cmsTitleIn" required></div>
+<div class="fld"><label for="cmsCat" data-i18n="cmsCategory"></label><select id="cmsCat"></select></div>
+<div class="fld"><label for="cmsBody" data-i18n="cmsBody"></label><textarea id="cmsBody" rows="4" required></textarea></div>
+<div class="fld"><label for="cmsSource" data-i18n="cmsSource"></label><input id="cmsSource" type="url" placeholder="https://…"></div>
+<div class="fld"><label for="cmsStatus" data-i18n="cmsStatus"></label><select id="cmsStatus"><option value="draft">Draft / مسودة</option><option value="approved">Approved / معتمد</option><option value="scheduled">Scheduled / مجدول</option></select></div>
+<div class="fld"><label for="cmsWhen" data-i18n="cmsWhen"></label><input id="cmsWhen" type="datetime-local"></div>
+<button class="btn" type="submit" data-i18n="cmsSave"></button>
+<button class="btn ghost" type="button" id="cmsReset" data-i18n="cmsClear"></button>
+<p class="note" style="margin-top:12px" data-i18n="cmsLocal"></p>
+</form>
+<div class="panel"><h3 data-i18n="cmsQueue" style="margin-bottom:12px"></h3><div id="cmsList"></div>
+<h3 data-i18n="cmsPublished" style="margin:22px 0 12px"></h3><div id="cmsPublishedList"></div></div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">
+<div class="cols">
+<div><h3>AI INSIDER</h3><p style="color:var(--mut)" data-i18n="footAbout"></p></div>
+<div><h3 data-i18n="sisters"></h3><ul>
+<li><a href="https://murtaza-omr.github.io/dev-pulse-news/">DEV PULSE</a></li>
+<li><a href="https://murtaza-omr.github.io/cyber-front-news/">CYBER FRONT</a></li>
+<li><a href="https://murtaza-omr.github.io/ai-insider-news/">AI INSIDER</a></li>
+<li><a href="https://murtaza-omr.github.io/dev-industry-news/">DEV INDUSTRY</a></li>
+<li><a href="https://murtaza-omr.github.io/tech-radar-news/">TECH RADAR</a></li>
+<li><a href="https://murtaza-omr.github.io/">Mortada Platform — منصة المبرمج مرتضى</a></li></ul></div>
+<div><h3 data-i18n="sources"></h3><ul>
+<li><a href="https://news.ycombinator.com" target="_blank" rel="noopener">Hacker News (Algolia API)</a></li>
+<li><a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a></li>
+<li><a href="https://github.com" target="_blank" rel="noopener">GitHub API</a></li>
+<li><a href="https://sabouna-ai-production.up.railway.app" target="_blank" rel="noopener">Sabouna AI</a></li></ul></div>
+<div><h3 data-i18n="contact"></h3><ul>
+<li>Instagram: <a href="https://www.instagram.com/hd34" target="_blank" rel="noopener">@hd34</a></li>
+<li><a href="tel:+17633422732">+17633422732</a></li>
+<li><a href="tel:+447576061496">+447576061496</a></li>
+<li>GitHub: <a href="https://github.com/Murtaza-omr" target="_blank" rel="noopener">Murtaza-omr</a></li>
+<li>YouTube: <a href="https://www.youtube.com/@MortadaDailyProjects" target="_blank" rel="noopener">@MortadaDailyProjects</a></li>
+<li>Telegram: <a href="https://t.me/mr_8200" target="_blank" rel="noopener">@mr_8200</a></li>
+<li>X: <a href="https://x.com/Mutraza_ai" target="_blank" rel="noopener">@Mutraza_ai</a></li></ul></div>
+</div>
+<div class="credit">AI INSIDER · MURTAZA MEDIA NETWORK<br><strong>المبرمج مرتضى / Programmer Mortada</strong></div>
+</div></footer>
+
+<div class="modal" id="reader" role="dialog" aria-modal="true"><div class="box"><button class="x" data-close="reader" aria-label="Close">✕</button><div id="readerBody"></div></div></div>
+<div class="modal lightbox" id="lightbox" role="dialog" aria-modal="true"><div class="box"><button class="x" data-close="lightbox" aria-label="Close">✕</button><figure id="lightboxBody"></figure></div></div>
+
+<div class="ball-label">Sabouna AI · صابونة</div>
+<button class="ball" id="ball" aria-label="Sabouna AI assistant"><span class="eye l"><span class="pupil"></span></span><span class="eye r"><span class="pupil"></span></span><span class="mouth"></span></button>
+<div class="chat" id="chat" role="dialog" aria-label="Sabouna AI chat">
+<header><span>🔴 Sabouna AI — صابونة</span><button class="btn ghost small" id="chatClose" type="button">✕</button></header>
+<div class="msgs" id="chatMsgs"></div>
+<form id="chatForm"><input id="chatInput" autocomplete="off"><button class="btn small" type="submit" data-i18n="send"></button></form>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store={get(k,d){try{const v=localStorage.getItem("aiinsider_"+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem("aiinsider_"+k,JSON.stringify(v))}catch(e){}}};
+let lang=store.get("lang","ar");
+const CATS=[
+{id:"llm",ar:"النماذج اللغوية الكبيرة",en:"Large Language Models",q:"LLM",kw:["llm","gpt","claude","gemini","llama","language model","transformer","openai","anthropic"]},
+{id:"labs",ar:"مختبرات الذكاء الاصطناعي",en:"AI Labs",q:"OpenAI Anthropic AI lab",kw:["openai","anthropic","deepmind","google ai","meta ai","xai","mistral","lab"]},
+{id:"agents",ar:"وكلاء الذكاء الاصطناعي",en:"AI Agents",q:"AI agents",kw:["agent","agents","autonomous","mcp","tool use"]},
+{id:"genai",ar:"الذكاء الاصطناعي التوليدي",en:"Generative AI",q:"generative AI",kw:["generative","diffusion","genai","synthetic"]},
+{id:"media",ar:"توليد الصور والفيديو",en:"Image/Video Generation",q:"AI image video generation",kw:["image generation","video generation","sora","midjourney","stable diffusion","text-to-video","text-to-image"]},
+{id:"devtools",ar:"أدوات برمجة الذكاء الاصطناعي",en:"AI Programming Tools",q:"AI coding tools",kw:["coding","copilot","cursor","code generation","developer tool","programming"]},
+{id:"robotics",ar:"الروبوتات",en:"Robotics",q:"robotics AI",kw:["robot","robotics","humanoid","drone"]},
+{id:"ml",ar:"تعلّم الآلة",en:"Machine Learning",q:"machine learning",kw:["machine learning","neural","training","inference","gpu","model weights"]},
+{id:"papers",ar:"الأوراق البحثية",en:"Research Papers",q:"AI research paper",kw:["paper","arxiv","research","benchmark","dataset"]},
+{id:"startups",ar:"شركات الذكاء الاصطناعي الناشئة",en:"AI Startups",q:"AI startup funding",kw:["startup","funding","raised","valuation","seed round"]}];
+const T={
+ar:{tagline:"أخبار وأبحاث وأدوات الذكاء الاصطناعي من حول العالم — بيانات حية من Hacker News وOpenAlex وGitHub، مع المصدر والتاريخ والرابط في كل عنصر.",search:"بحث",searchPh:"ابحث في الأخبار والأبحاث والأدوات…",refresh:"تحديث البيانات",breaking:"عاجل",loading:"جارٍ تحميل البيانات الحقيقية…",catsTitle:"أقسام <span>الذكاء الاصطناعي</span>",catsSub:"قصص حقيقية من Hacker News مصنّفة حسب القسم. النقاط والتعليقات كما هي من المصدر.",latest:"أحدث القصص",trending:"الأكثر رواجاً (نقاط + تعليقات)",papersTitle:"أبحاث <span>حديثة</span>",papersSub:"بيانات وصفية حقيقية من OpenAlex لآخر 30 يوماً — العنوان والمؤلفون والمصدر والاستشهادات كما نشرها المصدر، مع رابط DOI أو OpenAlex.",toolsTitle:"دليل <span>النماذج والأدوات</span>",toolsSub:"مستودعات حقيقية من GitHub مرتّبة بالنجوم ومحدّثة مؤخراً.",peopleTitle:"متخصصون <span>حول العالم</span>",peopleSub:"باحثون من أوراق OpenAlex، ومشرفون على أدوات GitHub، وكتّاب قصص Hacker News — أسماء ومؤسسات من البيانات الحقيقية نفسها.",researchers:"باحثو الذكاء الاصطناعي (OpenAlex)",maintainers:"مختبرات ومشرفو الأدوات (GitHub)",hnAuthors:"كتّاب أخبار الذكاء الاصطناعي (Hacker News)",profileTitle:"ملف <span>البنّاء</span>",profileSub:"واحد من ملفات البنّائين والمتخصصين الذين تغطيهم الشبكة حول العالم.",libraryTitle:"مكتبتك <span>المحلية</span>",librarySub:"الإشارات المرجعية وسجلّ القراءة والنشرة تُحفظ في متصفحك فقط.",bookmarks:"الإشارات المرجعية",history:"سجلّ القراءة",newsletter:"النشرة البريدية",newsletterSub:"سجّل بريدك لتصلك خلاصة AI INSIDER.",email:"البريد الإلكتروني",subscribe:"اشترك",localOnly:"محلي فقط: يُحفظ في localStorage بمتصفحك، ولا يُرسل إلى أي خادم.",cmsTitle:"استوديو <span>التحرير المحلي</span>",cmsSub:"أضف وحرّر واعتمد وجدول مقالات تحريرية. كل شيء يعمل داخل هذا المتصفح.",cmsHeadline:"العنوان",cmsCategory:"القسم",cmsBody:"نص المقال",cmsSource:"رابط المصدر (اختياري)",cmsStatus:"الحالة",cmsWhen:"موعد النشر المجدول",cmsSave:"حفظ",cmsClear:"مسح النموذج",cmsLocal:"CMS محلي للمتصفح فقط — لا توجد قاعدة بيانات خادم، ولا يراه زوّار آخرون.",cmsQueue:"قائمة التحرير",cmsPublished:"منشور محلياً (معتمد وحان وقته)",footAbout:"منشور ذكاء اصطناعي من شبكة مرتضى الإعلامية: أخبار وأبحاث وأدوات حقيقية بمصادرها، بلا أخبار مختلقة.",sisters:"منشورات الشبكة",sources:"المصادر الحية",contact:"تواصل",send:"إرسال",retry:"إعادة المحاولة",all:"الكل",read:"اقرأ الملخص",source:"المصدر الأصلي",discuss:"نقاش Hacker News",bookmark:"حفظ",bookmarked:"محفوظ ✓",share:"مشاركة",copy:"نسخ الرابط",copied:"تم نسخ الرابط",points:"نقطة",comments:"تعليق",stars:"نجمة",forks:"تفرّع",updated:"آخر تحديث",cited:"استشهاد",authors:"المؤلفون",venue:"جهة النشر",unavail:"البيانات غير متاحة حالياً من المصدر. لم نعرض أي بديل مختلق.",empty:"لا نتائج مطابقة حالياً.",certCross:"شهادات أخرى مقدّمة من مرتضى موزّعة حسب الصلة على منشورات الشبكة الشقيقة:",submitted:"وثيقة مقدّمة — غير موثّقة بشكل مستقل",stories:"قصة حية",papersN:"ورقة بحثية",toolsN:"أداة/نموذج",peopleN:"متخصصاً",by:"بقلم",localItem:"مقال تحريري محلي",approve:"اعتماد",edit:"تحرير",del:"حذف",saved:"تم الحفظ محلياً",subscribed:"تم حفظ اشتراكك محلياً في هذا المتصفح.",chatHi:"أهلاً! أنا صابونة AI 🔴 اسألني عن أخبار الذكاء الاصطناعي أو الأبحاث أو الأدوات أو مرتضى.",chatFail:"تعذّر الوصول إلى خادم صابونة حالياً. جرّب سؤالاً عن الموقع أو الأقسام وسأجيب محلياً.",fullAtSource:"النص الكامل عند المصدر الأصلي؛ هذا ملخص ببيانات المصدر الوصفية فقط دون اختلاق محتوى.",abstract:"الملخص كما نشره المصدر",noAbstract:"لا ملخص متاحاً في بيانات المصدر.",papersInSet:"ورقة في المجموعة المحمّلة",reposInSet:"مستودع في المجموعة",storiesInSet:"قصة في المجموعة"},
+en:{tagline:"AI news, research and tools from around the world — live data from Hacker News, OpenAlex and GitHub, with source, date and link on every item.",search:"Search",searchPh:"Search news, papers and tools…",refresh:"Refresh data",breaking:"BREAKING",loading:"Loading real data…",catsTitle:"AI <span>Sections</span>",catsSub:"Real Hacker News stories classified by section. Points and comments exactly as sourced.",latest:"Latest stories",trending:"Trending (points + comments)",papersTitle:"Recent <span>Research</span>",papersSub:"Real OpenAlex metadata from the last 30 days — title, authors, venue and citations as published by the source, linked to DOI or OpenAlex.",toolsTitle:"Models & Tools <span>Directory</span>",toolsSub:"Real GitHub repositories ranked by stars and recently updated.",peopleTitle:"Specialists <span>Worldwide</span>",peopleSub:"Researchers from OpenAlex papers, maintainers of GitHub AI tools, and Hacker News AI authors — names and institutions from the real data itself.",researchers:"AI researchers (OpenAlex)",maintainers:"AI labs & tool maintainers (GitHub)",hnAuthors:"AI news authors (Hacker News)",profileTitle:"Builder <span>Profile</span>",profileSub:"One of the builders and specialists the network covers worldwide.",libraryTitle:"Your Local <span>Library</span>",librarySub:"Bookmarks, reading history and newsletter signup live in your browser only.",bookmarks:"Bookmarks",history:"Reading history",newsletter:"Newsletter",newsletterSub:"Leave your email for the AI INSIDER digest.",email:"Email",subscribe:"Subscribe",localOnly:"Local only: stored in this browser's localStorage, never sent to a server.",cmsTitle:"Local Editorial <span>Studio</span>",cmsSub:"Add, edit, approve and schedule editorial articles. Everything runs inside this browser.",cmsHeadline:"Headline",cmsCategory:"Category",cmsBody:"Article body",cmsSource:"Source URL (optional)",cmsStatus:"Status",cmsWhen:"Scheduled publish time",cmsSave:"Save",cmsClear:"Clear form",cmsLocal:"Browser-only local CMS — no server database, invisible to other visitors.",cmsQueue:"Editorial queue",cmsPublished:"Published locally (approved & due)",footAbout:"An AI publication of Murtaza Media Network: real news, research and tools with their sources — no invented news.",sisters:"Network publications",sources:"Live sources",contact:"Contact",send:"Send",retry:"Retry",all:"All",read:"Read summary",source:"Original source",discuss:"Hacker News discussion",bookmark:"Bookmark",bookmarked:"Saved ✓",share:"Share",copy:"Copy link",copied:"Link copied",points:"points",comments:"comments",stars:"stars",forks:"forks",updated:"Updated",cited:"citations",authors:"Authors",venue:"Venue",unavail:"Data is currently unavailable from the source. No invented substitute is shown.",empty:"No matching results right now.",certCross:"Further certificates submitted by Mortada are placed by relevance across the sister publications:",submitted:"Submitted document — not independently verified",stories:"live stories",papersN:"research papers",toolsN:"tools/models",peopleN:"specialists",by:"by",localItem:"Local editorial article",approve:"Approve",edit:"Edit",del:"Delete",saved:"Saved locally",subscribed:"Your signup was saved locally in this browser.",chatHi:"Hi! I'm Sabouna AI 🔴 Ask me about AI news, research, tools or Mortada.",chatFail:"Sabouna's server is unreachable right now. Ask about this site or its sections and I'll answer locally.",fullAtSource:"Full text lives at the original source; this summary uses source metadata only, with no invented content.",abstract:"Abstract as published by the source",noAbstract:"No abstract available in the source metadata.",papersInSet:"papers in loaded set",reposInSet:"repositories in set",storiesInSet:"stories in set"}};
+const t=k=>(T[lang]&&T[lang][k])||T.en[k]||k;
+const catName=id=>{const c=CATS.find(x=>x.id===id);return c?(lang==="ar"?c.ar:c.en):id};
+const fmtDate=d=>{try{return new Date(d).toLocaleDateString(lang==="ar"?"ar-EG":"en-GB",{year:"numeric",month:"short",day:"numeric"})}catch(e){return String(d||"")}};
+const num=n=>Number(n||0).toLocaleString(lang==="ar"?"ar-EG":"en-US");
+let stories=[],papers=[],tools=[],activeCat="all",query="",topic="llm";
+let bookmarks=store.get("bookmarks",[]),history=store.get("history",[]),cms=store.get("cms",[]);
+function toast(m){const el=$("#toast");el.textContent=m;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),2600)}
+function classify(title){const s=(title||"").toLowerCase();let best="llm",score=-1;for(const c of CATS){let sc=0;for(const k of c.kw)if(s.includes(k))sc+=k.length;if(sc>score){score=sc;best=c.id}}return best}
+async function fetchJSON(url){const r=await fetch(url,{headers:{Accept:"application/json"}});if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}
+function stateHTML(kind){return kind==="load"?`<div class="state"><div class="spin"></div>${t("loading")}</div>`:`<div class="state"><p>${t("unavail")}</p><button class="btn small" style="margin-top:14px" onclick="loadAll()">${t("retry")}</button></div>`}
+async function loadStories(){
+ $("#storyState").innerHTML=stateHTML("load");
+ const since=Math.floor(Date.now()/1000)-21*86400;
+ const qs=["LLM","AI agents","generative AI","OpenAI Anthropic","robotics AI","AI startup"];
+ try{
+  const all=await Promise.all(qs.map(q=>fetchJSON("https://hn.algolia.com/api/v1/search?query="+encodeURIComponent(q)+"&tags=story&hitsPerPage=30&numericFilters="+encodeURIComponent("created_at_i>"+since))));
+  const seen=new Map();
+  for(const res of all)for(const h of (res.hits||[])){if(!h.title||seen.has(h.objectID))continue;
+   seen.set(h.objectID,{id:"hn"+h.objectID,title:h.title,url:h.url||("https://news.ycombinator.com/item?id="+h.objectID),hn:"https://news.ycombinator.com/item?id="+h.objectID,author:h.author||"—",date:h.created_at,points:h.points||0,comments:h.num_comments||0,cat:classify(h.title),source:"Hacker News"});}
+  stories=[...seen.values()].sort((a,b)=>new Date(b.date)-new Date(a.date));
+  if(!stories.length)throw new Error("empty");
+  $("#storyState").innerHTML="";renderStories();renderHero();renderTicker();renderAuthors();renderStats();
+ }catch(e){$("#storyState").innerHTML=stateHTML("err");$("#hero").innerHTML=stateHTML("err");$("#tickerMove").textContent=t("unavail")}
+}
+async function loadCatStories(cat){
+ const c=CATS.find(x=>x.id===cat);if(!c)return;
+ const since=Math.floor(Date.now()/1000)-60*86400;
+ try{const res=await fetchJSON("https://hn.algolia.com/api/v1/search?query="+encodeURIComponent(c.q)+"&tags=story&hitsPerPage=30&numericFilters="+encodeURIComponent("created_at_i>"+since));
+  const ids=new Set(stories.map(s=>s.id));let added=0;
+  for(const h of (res.hits||[])){const id="hn"+h.objectID;if(!h.title||ids.has(id))continue;added++;
+   stories.push({id,title:h.title,url:h.url||("https://news.ycombinator.com/item?id="+h.objectID),hn:"https://news.ycombinator.com/item?id="+h.objectID,author:h.author||"—",date:h.created_at,points:h.points||0,comments:h.num_comments||0,cat:cat,source:"Hacker News"});}
+  if(added){stories.sort((a,b)=>new Date(b.date)-new Date(a.date));renderAuthors();renderStats()}
+ }catch(e){/* keep existing real data; empty state stays honest */}
+ renderStories();
+}
+function abstractText(inv){if(!inv)return "";const words=[];for(const w in inv)for(const i of inv[w])words[i]=w;return words.join(" ")}
+async function loadPapers(){
+ $("#paperState").innerHTML=stateHTML("load");$("#researcherState").innerHTML="";
+ const from=new Date(Date.now()-30*864e5).toISOString().slice(0,10);
+ const url="https://api.openalex.org/works?search="+encodeURIComponent("artificial intelligence")+"&filter=from_publication_date:"+from+"&sort=publication_date:desc&per-page=20&select=id,doi,display_name,publication_date,primary_location,authorships,cited_by_count,abstract_inverted_index";
+ try{const data=await fetchJSON(url);
+  papers=(data.results||[]).filter(w=>w.display_name).map(w=>({id:w.id,title:w.display_name,date:w.publication_date,doi:w.doi||"",venue:(w.primary_location&&w.primary_location.source&&w.primary_location.source.display_name)||"OpenAlex",cited:w.cited_by_count||0,abstract:abstractText(w.abstract_inverted_index),
+   authors:(w.authorships||[]).map(a=>({name:a.author&&a.author.display_name,inst:(a.institutions&&a.institutions[0]&&a.institutions[0].display_name)||""})).filter(a=>a.name)}));
+  if(!papers.length)throw new Error("empty");
+  $("#paperState").innerHTML="";renderPapers();renderResearchers();renderStats();
+ }catch(e){$("#paperState").innerHTML=stateHTML("err");$("#researcherState").innerHTML=stateHTML("err");$("#paperGrid").innerHTML="";$("#researcherGrid").innerHTML=""}
+}
+async function loadTools(){
+ $("#toolState").innerHTML=stateHTML("load");
+ const recent=new Date(Date.now()-30*864e5).toISOString().slice(0,10);
+ const url="https://api.github.com/search/repositories?q="+encodeURIComponent("topic:"+topic+" pushed:>"+recent)+"&sort=stars&per_page=12";
+ try{const data=await fetchJSON(url);
+  tools=(data.items||[]).map(r=>({id:"gh"+r.id,name:r.full_name,desc:r.description||"",url:r.html_url,stars:r.stargazers_count||0,forks:r.forks_count||0,lang:r.language||"—",updated:r.pushed_at||r.updated_at,owner:r.owner?r.owner.login:"—",avatar:r.owner?r.owner.avatar_url:"",ownerUrl:r.owner?r.owner.html_url:r.html_url,topics:r.topics||[]}));
+  if(!tools.length)throw new Error("empty");
+  $("#toolState").innerHTML="";renderTools();renderMaintainers();renderStats();
+ }catch(e){$("#toolState").innerHTML=stateHTML("err");$("#toolGrid").innerHTML="";$("#maintainerGrid").innerHTML=""}
+}
+function loadAll(){loadStories();loadPapers();loadTools()}
+
+function matches(txt){return !query||(txt||"").toLowerCase().includes(query)}
+function shareLinks(title,url){
+ const u=encodeURIComponent(url),ti=encodeURIComponent(title);
+ return `<a class="btn ghost small" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=${ti}&url=${u}">X</a>
+ <a class="btn ghost small" target="_blank" rel="noopener" href="https://t.me/share/url?url=${u}&text=${ti}">Telegram</a>
+ <a class="btn ghost small" target="_blank" rel="noopener" href="https://wa.me/?text=${ti}%20${u}">WhatsApp</a>
+ <button class="btn ghost small" type="button" onclick="copyLink('${esc(url)}')">${t("copy")}</button>`}
+window.copyLink=u=>{if(navigator.clipboard)navigator.clipboard.writeText(u).then(()=>toast(t("copied")));else toast(u)};
+function isBookmarked(id){return bookmarks.some(b=>b.id===id)}
+window.toggleBookmark=(id,title,url,source,date)=>{if(isBookmarked(id))bookmarks=bookmarks.filter(b=>b.id!==id);else bookmarks.unshift({id,title,url,source,date});store.set("bookmarks",bookmarks);renderLibrary();renderStories();renderPapers()};
+window.bookmarkItem=(kind,id)=>{let it=null;
+ if(kind==="story"){const s=stories.find(x=>x.id===id);if(s)it=[s.id,s.title,s.url,"Hacker News",s.date]}
+ if(kind==="paper"){const p=papers.find(x=>x.id===id);if(p)it=[p.id,p.title,p.doi||p.id,"OpenAlex",p.date]}
+ if(kind==="tool"){const x=tools.find(y=>y.id===id);if(x)it=[x.id,x.name,x.url,"GitHub",x.updated]}
+ if(it)toggleBookmark(...it)};
+function pushHistory(item){history=[item,...history.filter(h=>h.id!==item.id)].slice(0,30);store.set("history",history);renderLibrary()}
+function renderStats(){
+ const people=new Set();papers.forEach(p=>p.authors.forEach(a=>people.add(a.name)));tools.forEach(x=>people.add(x.owner));stories.forEach(s=>people.add(s.author));
+ $("#stats").innerHTML=[[stories.length,t("stories")],[papers.length,t("papersN")],[tools.length,t("toolsN")],[people.size,t("peopleN")]]
+ .map(([n,l])=>`<div class="stat"><div class="n">${num(n)}</div><div class="l">${l}</div></div>`).join("")}
+function renderTicker(){const top=[...stories].sort((a,b)=>(b.points+b.comments)-(a.points+a.comments)).slice(0,8);
+ $("#tickerMove").textContent=top.map(s=>s.title+"  ◆  ").join("")}
+function renderHero(){if(!stories.length)return;
+ const s=[...stories].sort((a,b)=>(b.points+2*b.comments)-(a.points+2*a.comments))[0];
+ $("#hero").outerHTML=`<div class="hero" id="hero"><span class="badge">${t("breaking")} · ${esc(catName(s.cat))}</span>
+ <h2>${esc(s.title)}</h2><div class="meta"><span>${t("by")} ${esc(s.author)}</span><span>${fmtDate(s.date)}</span><span>▲ ${num(s.points)} ${t("points")}</span><span>💬 ${num(s.comments)} ${t("comments")}</span><span>${t("source")}: Hacker News</span></div>
+ <div class="actions"><button class="btn" onclick="openStory('${s.id}')">${t("read")}</button>
+ <a class="btn ghost" href="${esc(s.url)}" target="_blank" rel="noopener">${t("source")} ↗</a>
+ <a class="btn ghost" href="${esc(s.hn)}" target="_blank" rel="noopener">${t("discuss")} ↗</a></div></div>`}
+function storyCard(s){return `<article class="card"><span class="cat">${esc(catName(s.cat))}</span><h3>${esc(s.title)}</h3>
+ <div class="meta"><span>${t("by")} ${esc(s.author)}</span><span>${fmtDate(s.date)}</span></div>
+ <div class="meta"><span class="score">▲ ${num(s.points)} ${t("points")}</span><span>💬 ${num(s.comments)} ${t("comments")}</span><span>Hacker News</span></div>
+ <div class="row"><button class="btn small" onclick="openStory('${s.id}')">${t("read")}</button>
+ <a class="btn ghost small" href="${esc(s.url)}" target="_blank" rel="noopener">${t("source")} ↗</a>
+ <button class="btn ghost small" onclick="bookmarkItem('story','${s.id}')">${isBookmarked(s.id)?t("bookmarked"):t("bookmark")}</button></div></article>`}
+function renderStories(){
+ let list=stories.filter(s=>(activeCat==="all"||s.cat===activeCat)&&matches(s.title+" "+s.author));
+ const local=cms.filter(c=>c.status==="approved"||(c.status==="scheduled"&&c.when&&new Date(c.when)<=new Date()))
+   .filter(c=>(activeCat==="all"||c.cat===activeCat)&&matches(c.title+" "+c.body));
+ $("#storyGrid").innerHTML=(local.map(c=>`<article class="card"><span class="cat purple">${esc(catName(c.cat))} · ${t("localItem")}</span><h3>${esc(c.title)}</h3><p>${esc(c.body.slice(0,180))}</p><div class="meta"><span>${fmtDate(c.when||c.created)}</span><span>Murtaza Media Network Editorial Desk</span></div><div class="row"><button class="btn small" onclick="openLocal('${c.id}')">${t("read")}</button></div></article>`).join("")
+  +list.slice(0,24).map(storyCard).join(""))||`<div class="state">${t("empty")}</div>`;
+ const trend=[...stories].sort((a,b)=>(b.points+b.comments)-(a.points+a.comments)).slice(0,8);
+ $("#trendList").innerHTML=trend.map((s,i)=>`<div class="item" onclick="openStory('${s.id}')"><div class="rank">${i+1}</div><div><strong>${esc(s.title)}</strong><div class="meta"><span class="score">▲ ${num(s.points)}</span><span>💬 ${num(s.comments)}</span><span>${fmtDate(s.date)}</span><span>${esc(catName(s.cat))}</span></div></div></div>`).join("")||`<div class="state">${t("empty")}</div>`}
+window.openStory=id=>{const s=stories.find(x=>x.id===id);if(!s)return;pushHistory({id:s.id,title:s.title,url:s.url,source:"Hacker News",date:s.date});
+ openReader(`<span class="cat" style="display:inline-block;font-size:.75rem;font-weight:900;color:#0b0620;background:linear-gradient(90deg,var(--ice),#a5f3fc);border-radius:999px;padding:3px 14px">${esc(catName(s.cat))}</span>
+ <h2>${esc(s.title)}</h2><div class="meta"><span>${t("by")} ${esc(s.author)}</span><span>${fmtDate(s.date)}</span><span>▲ ${num(s.points)} ${t("points")}</span><span>💬 ${num(s.comments)} ${t("comments")}</span></div>
+ <p>${t("fullAtSource")}</p><p><strong>${t("source")}:</strong> Hacker News — <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a></p>
+ <div class="share"><a class="btn small" href="${esc(s.url)}" target="_blank" rel="noopener">${t("source")} ↗</a>
+ <a class="btn ghost small" href="${esc(s.hn)}" target="_blank" rel="noopener">${t("discuss")} ↗</a>
+ <button class="btn ghost small" onclick="bookmarkItem('story','${s.id}')">${isBookmarked(s.id)?t("bookmarked"):t("bookmark")}</button>${shareLinks(s.title,s.url)}</div>`)};
+window.openLocal=id=>{const c=cms.find(x=>x.id===id);if(!c)return;pushHistory({id:c.id,title:c.title,url:c.source||location.href,source:t("localItem"),date:c.when||c.created});
+ openReader(`<span class="cat" style="display:inline-block;font-size:.75rem;font-weight:900;color:#0b0620;background:linear-gradient(90deg,var(--plasma),#e9d5ff);border-radius:999px;padding:3px 14px">${esc(catName(c.cat))} · ${t("localItem")}</span>
+ <h2>${esc(c.title)}</h2><div class="meta"><span>Murtaza Media Network Editorial Desk</span><span>${fmtDate(c.when||c.created)}</span></div>
+ <p>${esc(c.body)}</p>${c.source?`<p><strong>${t("source")}:</strong> <a href="${esc(c.source)}" target="_blank" rel="noopener">${esc(c.source)}</a></p>`:""}
+ <div class="share">${shareLinks(c.title,location.href)}</div>`)};
+function openReader(html){$("#readerBody").innerHTML=html;$("#reader").classList.add("open")}
+function renderPapers(){
+ const list=papers.filter(p=>matches(p.title+" "+p.authors.map(a=>a.name).join(" ")+" "+p.venue));
+ $("#paperGrid").innerHTML=list.map((p,i)=>{const link=p.doi||p.id;return `<article class="card"><span class="cat purple">${esc(catName("papers"))}</span><h3>${esc(p.title)}</h3>
+ <p>${esc(p.authors.slice(0,4).map(a=>a.name).join(", "))}${p.authors.length>4?" +"+(p.authors.length-4):""}</p>
+ <div class="meta"><span>${fmtDate(p.date)}</span><span>${esc(p.venue)}</span><span class="score">${num(p.cited)} ${t("cited")}</span><span>OpenAlex</span></div>
+ <div class="row"><button class="btn small" onclick="openPaper(${papers.indexOf(p)})">${t("read")}</button>
+ <a class="btn ghost small" href="${esc(link)}" target="_blank" rel="noopener">${p.doi?"DOI":"OpenAlex"} ↗</a>
+ <button class="btn ghost small" onclick="bookmarkItem('paper',${JSON.stringify(p.id)})">${isBookmarked(p.id)?t("bookmarked"):t("bookmark")}</button></div></article>`}).join("")||`<div class="state">${t("empty")}</div>`}
+window.openPaper=i=>{const p=papers[i];if(!p)return;const link=p.doi||p.id;pushHistory({id:p.id,title:p.title,url:link,source:"OpenAlex",date:p.date});
+ openReader(`<span class="cat" style="display:inline-block;font-size:.75rem;font-weight:900;color:#0b0620;background:linear-gradient(90deg,var(--plasma),#e9d5ff);border-radius:999px;padding:3px 14px">${esc(catName("papers"))}</span>
+ <h2>${esc(p.title)}</h2><div class="meta"><span>${fmtDate(p.date)}</span><span>${num(p.cited)} ${t("cited")}</span><span>OpenAlex</span></div>
+ <p><strong>${t("authors")}:</strong> ${esc(p.authors.map(a=>a.name+(a.inst?" ("+a.inst+")":"")).join(" · "))}</p>
+ <p><strong>${t("venue")}:</strong> ${esc(p.venue)}</p>
+ <p><strong>${t("abstract")}:</strong></p><p>${p.abstract?esc(p.abstract.slice(0,1600)):t("noAbstract")}</p>
+ <div class="share"><a class="btn small" href="${esc(link)}" target="_blank" rel="noopener">${p.doi?"DOI":"OpenAlex"} ↗</a>${shareLinks(p.title,link)}</div>`)};
+function renderTools(){
+ const list=tools.filter(x=>matches(x.name+" "+x.desc+" "+x.owner));
+ $("#toolGrid").innerHTML=list.map(x=>`<article class="card"><span class="cat">${esc(x.lang)}</span><h3>${esc(x.name)}</h3><p>${esc(x.desc||"—")}</p>
+ <div class="meta"><span class="score">★ ${num(x.stars)} ${t("stars")}</span><span>⑂ ${num(x.forks)} ${t("forks")}</span><span>${t("updated")}: ${fmtDate(x.updated)}</span></div>
+ <div class="meta"><span>${esc(x.topics.slice(0,4).join(" · "))}</span><span>GitHub</span></div>
+ <div class="row"><a class="btn small" href="${esc(x.url)}" target="_blank" rel="noopener">GitHub ↗</a>
+ <button class="btn ghost small" onclick="bookmarkItem('tool','${x.id}')">${isBookmarked(x.id)?t("bookmarked"):t("bookmark")}</button></div></article>`).join("")||`<div class="state">${t("empty")}</div>`}
+function personCard(name,sub,meta,initial,img,href){
+ return `<article class="card"><div class="person"><div class="avatar">${img?`<img src="${esc(img)}" alt="${esc(name)}" loading="lazy">`:esc(initial||name.slice(0,1).toUpperCase())}</div>
+ <div><h3>${href?`<a href="${esc(href)}" target="_blank" rel="noopener">${esc(name)}</a>`:esc(name)}</h3><p>${esc(sub)}</p><p>${esc(meta)}</p></div></div></article>`}
+function renderResearchers(){
+ const map=new Map();
+ papers.forEach(p=>p.authors.forEach(a=>{const cur=map.get(a.name)||{name:a.name,inst:a.inst,count:0,cited:0};cur.count++;cur.cited+=p.cited;if(!cur.inst)cur.inst=a.inst;map.set(a.name,cur)}));
+ const list=[...map.values()].sort((a,b)=>b.count-a.count||b.cited-a.cited).slice(0,9);
+ $("#researcherGrid").innerHTML=list.map(r=>personCard(r.name,r.inst||"OpenAlex",r.count+" "+t("papersInSet")+" · "+num(r.cited)+" "+t("cited"))).join("")||`<div class="state">${t("empty")}</div>`}
+function renderMaintainers(){
+ const map=new Map();
+ tools.forEach(x=>{const cur=map.get(x.owner)||{name:x.owner,avatar:x.avatar,url:x.ownerUrl,count:0,stars:0,top:x.name};cur.count++;cur.stars+=x.stars;map.set(x.owner,cur)});
+ const list=[...map.values()].sort((a,b)=>b.stars-a.stars).slice(0,9);
+ $("#maintainerGrid").innerHTML=list.map(m=>personCard(m.name,m.top,m.count+" "+t("reposInSet")+" · ★ "+num(m.stars),null,m.avatar,m.url)).join("")||`<div class="state">${t("empty")}</div>`}
+function renderAuthors(){
+ const map=new Map();
+ stories.forEach(s=>{const cur=map.get(s.author)||{name:s.author,count:0,points:0,comments:0};cur.count++;cur.points+=s.points;cur.comments+=s.comments;map.set(s.author,cur)});
+ const list=[...map.values()].sort((a,b)=>b.points-a.points).slice(0,8);
+ const mortada=personCard(lang==="ar"?"المبرمج مرتضى":"Programmer Mortada","Sabouna AI · Mortada Platform","48 projects · 2026-12-19","م",null,"https://murtaza-omr.github.io/");
+ const desk=personCard("Murtaza Media Network Editorial Desk","AI INSIDER","MURTAZA MEDIA NETWORK","M");
+ $("#authorGrid").innerHTML=mortada+desk+list.map(a=>personCard(a.name,"Hacker News",a.count+" "+t("storiesInSet")+" · ▲ "+num(a.points)+" · 💬 "+num(a.comments))).join("")}
+const CERTS=[
+{img:"assets/cert-01.jpg",title:"15th DeepLearning.AI Certificate, Deep Learning Specialization (Tesla University)",date:"August 27, 2026"},
+{img:"assets/cert-02.jpg",title:"Meta Certified AI Engineering Professional",date:"March 10, 2026"},
+{img:"assets/cert-03.jpg",title:"Harvard University, Master's Degree in Advanced AI Testing Tool Development",date:"February 1st, 2026"}];
+function renderCerts(){
+ $("#certGrid").innerHTML=CERTS.map((c,i)=>`<figure class="cert" onclick="openCert(${i})" tabindex="0" role="button" aria-label="${esc(c.title)}">
+ <img src="${c.img}" alt="${esc(c.title)} — ${esc(c.date)}" loading="lazy">
+ <figcaption><b>${esc(c.title)} — ${esc(c.date)}</b><span class="unv">${t("submitted")}</span></figcaption></figure>`).join("")}
+window.openCert=i=>{const c=CERTS[i];$("#lightboxBody").innerHTML=`<img src="${c.img}" alt="${esc(c.title)}"><figcaption><strong>${esc(c.title)} — ${esc(c.date)}</strong><br><span style="color:var(--gold)">${t("submitted")}</span><br>هذه الوثائق مقدمة من مرتضى نفسه ولم تتحقق الشبكة منها بشكل مستقل. / These documents were submitted by Mortada himself; the network has not independently verified them.</figcaption>`;$("#lightbox").classList.add("open")};
+function renderLibrary(){
+ const row=b=>`<div style="display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:9px 0"><div><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.title)}</a><div class="meta"><span>${esc(b.source||"")}</span><span>${fmtDate(b.date)}</span></div></div></div>`;
+ $("#bookmarkList").innerHTML=bookmarks.length?bookmarks.map(row).join(""):`<p style="color:var(--mut)">${t("empty")}</p>`;
+ $("#historyList").innerHTML=history.length?history.slice(0,10).map(row).join(""):`<p style="color:var(--mut)">${t("empty")}</p>`;
+ const sub=store.get("newsletter","");
+ $("#newsState").innerHTML=sub?`<p style="color:var(--ok)">✓ ${esc(sub)}</p>`:""}
+function renderCMS(){
+ $("#cmsList").innerHTML=cms.length?`<table><tr><th>${t("cmsHeadline")}</th><th>${t("cmsStatus")}</th><th></th></tr>`+cms.map(c=>`<tr><td><strong>${esc(c.title)}</strong><div class="meta"><span>${esc(catName(c.cat))}</span><span>${c.when?fmtDate(c.when):fmtDate(c.created)}</span></div></td><td>${esc(c.status)}</td>
+ <td style="white-space:nowrap"><button class="btn ghost small" onclick="approveCMS('${c.id}')">${t("approve")}</button> <button class="btn ghost small" onclick="editCMS('${c.id}')">${t("edit")}</button> <button class="btn ghost small" onclick="deleteCMS('${c.id}')">${t("del")}</button></td></tr>`).join("")+"</table>":`<p style="color:var(--mut)">${t("empty")}</p>`;
+ const pub=cms.filter(c=>c.status==="approved"||(c.status==="scheduled"&&c.when&&new Date(c.when)<=new Date()));
+ $("#cmsPublishedList").innerHTML=pub.length?pub.map(c=>`<p style="border-bottom:1px solid var(--line);padding:8px 0"><strong>${esc(c.title)}</strong> <span class="meta">${esc(catName(c.cat))} · ${fmtDate(c.when||c.created)}</span></p>`).join(""):`<p style="color:var(--mut)">${t("empty")}</p>`}
+window.approveCMS=id=>{const c=cms.find(x=>x.id===id);if(c){c.status="approved";store.set("cms",cms);renderCMS();renderStories();toast(t("saved"))}};
+window.deleteCMS=id=>{cms=cms.filter(x=>x.id!==id);store.set("cms",cms);renderCMS();renderStories()};
+window.editCMS=id=>{const c=cms.find(x=>x.id===id);if(!c)return;$("#cmsId").value=c.id;$("#cmsTitleIn").value=c.title;$("#cmsCat").value=c.cat;$("#cmsBody").value=c.body;$("#cmsSource").value=c.source||"";$("#cmsStatus").value=c.status;$("#cmsWhen").value=c.when||"";$("#cmsSec").scrollIntoView({behavior:"smooth"})};
+
+function applyLang(){
+ document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ $$("[data-i18n]").forEach(el=>el.textContent=t(el.dataset.i18n));
+ $$("[data-i18n-html]").forEach(el=>el.innerHTML=t(el.dataset.i18nHtml));
+ $$("[data-i18n-ph]").forEach(el=>el.placeholder=t(el.dataset.i18nPh));
+ $("#langBtn").textContent=lang==="ar"?"English":"العربية";
+ $$(".lang-ar").forEach(el=>el.hidden=lang!=="ar");
+ $$(".lang-en").forEach(el=>el.hidden=lang!=="en");
+ $("#catChips").innerHTML=`<button class="chip ${activeCat==="all"?"on":""}" data-cat="all">${t("all")}</button>`+
+  CATS.map(c=>`<button class="chip ${activeCat===c.id?"on":""}" data-cat="${c.id}">${lang==="ar"?c.ar:c.en}</button>`).join("");
+ $$("#catChips .chip").forEach(b=>b.onclick=()=>{activeCat=b.dataset.cat;applyLang();if(activeCat!=="all")loadCatStories(activeCat);else renderStories()});
+ const topics=["llm","ai-agents","generative-ai","machine-learning","robotics","deep-learning"];
+ $("#topicChips").innerHTML=topics.map(x=>`<button class="chip ${topic===x?"on":""}" data-topic="${x}">topic:${x}</button>`).join("");
+ $$("#topicChips .chip").forEach(b=>b.onclick=()=>{topic=b.dataset.topic;applyLang();loadTools()});
+ $("#cmsCat").innerHTML=CATS.map(c=>`<option value="${c.id}">${lang==="ar"?c.ar:c.en}</option>`).join("");
+ $("#profileShare").innerHTML=shareLinks("AI INSIDER — Mortada / Sabouna AI profile","https://murtaza-omr.github.io/ai-insider-news/");
+ renderCerts();renderLibrary();renderCMS();
+ if(stories.length){renderStories();renderAuthors();const h=$("#hero");if(h&&h.classList.contains("hero"))renderHero();renderTicker()}
+ if(papers.length){renderPapers();renderResearchers()}
+ if(tools.length){renderTools();renderMaintainers()}
+ renderStats();
+}
+$("#langBtn").onclick=()=>{lang=lang==="ar"?"en":"ar";store.set("lang",lang);applyLang()};
+$("#refreshBtn").onclick=()=>loadAll();
+$("#papersRetry").onclick=()=>loadPapers();
+function doSearch(){query=$("#search").value.trim().toLowerCase();renderStories();renderPapers();renderTools()}
+$("#searchBtn").onclick=doSearch;
+$("#search").addEventListener("input",doSearch);
+$("#newsForm").onsubmit=e=>{e.preventDefault();store.set("newsletter",$("#newsEmail").value.trim());renderLibrary();toast(t("subscribed"))};
+$("#cmsForm").onsubmit=e=>{e.preventDefault();
+ const id=$("#cmsId").value||("cms"+Date.now());
+ const item={id,title:$("#cmsTitleIn").value.trim(),cat:$("#cmsCat").value,body:$("#cmsBody").value.trim(),source:$("#cmsSource").value.trim(),status:$("#cmsStatus").value,when:$("#cmsWhen").value,created:new Date().toISOString()};
+ const ix=cms.findIndex(x=>x.id===id);if(ix>=0)cms[ix]={...cms[ix],...item,created:cms[ix].created};else cms.unshift(item);
+ store.set("cms",cms);e.target.reset();$("#cmsId").value="";applyLang();toast(t("saved"))};
+$("#cmsReset").onclick=()=>{$("#cmsForm").reset();$("#cmsId").value=""};
+$$("[data-close]").forEach(b=>b.onclick=()=>$("#"+b.dataset.close).classList.remove("open"));
+$$(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)m.classList.remove("open")}));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")$$(".modal").forEach(m=>m.classList.remove("open"))});
+/* Sabouna AI assistant — red ball, eyes follow pointer */
+const ball=$("#ball"),pupils=$$(".ball .pupil");
+document.addEventListener("pointermove",e=>{const r=ball.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
+ const dx=e.clientX-cx,dy=e.clientY-cy,d=Math.hypot(dx,dy)||1,m=Math.min(4,d/40);
+ pupils.forEach(p=>p.style.transform=`translate(${dx/d*m}px,${dy/d*m}px)`)});
+let chatHistory=[],chatOpened=false;
+function addMsg(text,who){const d=document.createElement("div");d.className="msg "+who;d.textContent=text;$("#chatMsgs").appendChild(d);$("#chatMsgs").scrollTop=1e9;return d}
+ball.onclick=()=>{$("#chat").classList.toggle("open");if(!chatOpened){chatOpened=true;addMsg(t("chatHi"),"bot")}$("#chatInput").focus()};
+$("#chatClose").onclick=()=>$("#chat").classList.remove("open");
+function localAnswer(q){
+ const s=q.toLowerCase();
+ if(/مرتضى|mortada|صابونة|sabouna/.test(s))return lang==="ar"
+  ?"مرتضى (المبرمج مرتضى) مطوّر برمجيات عراقي وطالب أمن سيبراني، صانع صابونة AI الحية على https://sabouna-ai-production.up.railway.app وبوتها @SabounaAI_bot. منصّته https://murtaza-omr.github.io/ جمعت 48 مشروعاً حتى 2026-12-19، وينشر 10 مشاريع حقيقية يومياً منذ 2026-12-15 منها مشروعا ذكاء اصطناعي. ملفه الكامل في قسم «ملف البنّاء» بهذه الصفحة مع إفصاح الملكية."
+  :"Mortada (Programmer Mortada) is an Iraqi software developer and cybersecurity student, maker of the live Sabouna AI at https://sabouna-ai-production.up.railway.app and its @SabounaAI_bot. His platform https://murtaza-omr.github.io/ gathered 48 projects by 2026-12-19, shipping 10 real projects a day since 2026-12-15 including two AI projects. His full profile is in the Builder Profile section here, with ownership disclosure.";
+ if(/تواصل|contact|انستغرام|instagram|هاتف|phone/.test(s))return "Instagram @hd34 · +17633422732 · +447576061496 · GitHub Murtaza-omr · YouTube @MortadaDailyProjects · Telegram @mr_8200 · X @Mutraza_ai";
+ if(/قسم|أقسام|categor|section/.test(s))return CATS.map(c=>lang==="ar"?c.ar:c.en).join(" · ");
+ if(/رائج|trending|أخبار|news|اليوم|today/.test(s)&&stories.length){const top=[...stories].sort((a,b)=>(b.points+b.comments)-(a.points+a.comments)).slice(0,3);
+  return (lang==="ar"?"الأكثر رواجاً الآن من Hacker News:\n":"Trending now from Hacker News:\n")+top.map((x,i)=>(i+1)+". "+x.title+" ("+x.points+" ▲) "+x.url).join("\n")}
+ if(/بحث|أبحاث|paper|research/.test(s)&&papers.length){return (lang==="ar"?"أحدث الأبحاث من OpenAlex:\n":"Latest OpenAlex research:\n")+papers.slice(0,3).map((p,i)=>(i+1)+". "+p.title+" — "+(p.doi||p.id)).join("\n")}
+ if(/أدوات|tools|نماذج|models|github/.test(s)&&tools.length){return (lang==="ar"?"أبرز الأدوات من GitHub:\n":"Top GitHub AI tools:\n")+tools.slice(0,3).map((x,i)=>(i+1)+". "+x.name+" ★"+x.stars+" "+x.url).join("\n")}
+ if(/موقع|site|insider|شبكة|network/.test(s))return lang==="ar"
+  ?"AI INSIDER منشور ذكاء اصطناعي ضمن MURTAZA MEDIA NETWORK، ببيانات حية من Hacker News وOpenAlex وGitHub. المنشورات الشقيقة: DEV PULSE وCYBER FRONT وDEV INDUSTRY وTECH RADAR."
+  :"AI INSIDER is the AI publication of MURTAZA MEDIA NETWORK, with live data from Hacker News, OpenAlex and GitHub. Sisters: DEV PULSE, CYBER FRONT, DEV INDUSTRY, TECH RADAR.";
+ return null}
+$("#chatForm").onsubmit=async e=>{e.preventDefault();
+ const input=$("#chatInput"),msg=input.value.trim();if(!msg)return;input.value="";
+ addMsg(msg,"me");chatHistory.push({role:"user",content:msg});
+ const local=localAnswer(msg);
+ if(local){addMsg(local,"bot");chatHistory.push({role:"assistant",content:local});return}
+ const wait=addMsg("…","bot");
+ try{const r=await fetch("https://sabouna-ai-production.up.railway.app/api/assistant/chat",{method:"POST",headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({message:msg,project:"AI INSIDER",lang:lang,history:chatHistory.slice(-8)})});
+  if(!r.ok)throw new Error("HTTP "+r.status);
+  const data=await r.json();
+  const reply=data.reply||data.message||data.answer||data.text||"";
+  if(!reply)throw new Error("empty");
+  wait.textContent=reply;chatHistory.push({role:"assistant",content:reply});
+ }catch(err){wait.textContent=t("chatFail")}};
+applyLang();
+loadAll();
+</script>
+</body>
+</html>
