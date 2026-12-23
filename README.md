@@ -4,7 +4,7 @@ AI news, research papers, models/tools and global AI specialists — live data o
 
 - **Preview:** https://murtaza-omr.github.io/ai-insider-news/
 - **Repository:** https://github.com/Murtaza-omr/ai-insider-news
-- **Credit:** المبرمج مرتضى / Programmer Mortada
+- **Credit:** المطور مرتضى / Developer Mortada
 - **Contact:** Instagram [@hd34](https://www.instagram.com/hd34) · +17633422732 · +447576061496
 
 Sister publications: [DEV PULSE](https://murtaza-omr.github.io/dev-pulse-news/) · [CYBER FRONT](https://murtaza-omr.github.io/cyber-front-news/) · [AI INSIDER](https://murtaza-omr.github.io/ai-insider-news/) · [DEV INDUSTRY](https://murtaza-omr.github.io/dev-industry-news/) · [TECH RADAR](https://murtaza-omr.github.io/tech-radar-news/) · [Mortada Platform](https://murtaza-omr.github.io/)
