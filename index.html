@@ -114,7 +114,7 @@ section{margin:38px 0}
 .cert img{width:100%;height:210px;object-fit:cover;object-position:top;display:block;background:#eee}
 .cert figcaption{padding:14px 16px;font-size:.9rem}
 .cert figcaption b{display:block;line-height:1.45}
-.cert .unv{color:#8a6d00;font-size:.8rem;font-weight:700}
+.cert .unv{color:#8fa3bf;opacity:.85;font-size:.72rem;font-weight:400}
 .links-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
 .links-list a{border:1px solid var(--line);border-radius:999px;padding:7px 15px;background:rgba(255,255,255,.05);color:var(--txt);font-size:.9rem;font-weight:700}
 form .fld{margin-bottom:12px}label{display:block;font-weight:700;font-size:.9rem;margin-bottom:5px;color:var(--mut)}
@@ -162,6 +162,7 @@ footer ul{list-style:none;display:grid;gap:8px}footer a{color:#ddd6ff}
 .refs{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}.refs li{margin:6px 0 6px 20px;color:var(--mut);font-size:.92rem}
 .dash{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
 .empty{border:1px dashed var(--line);border-radius:14px;padding:18px;color:var(--mut);text-align:center}
+.cert-disclaimer{font-size:.78rem;color:#8fa3bf;opacity:.85;margin:6px 0 0;line-height:1.6;font-weight:400}
 </style>
 </head>
 <body>
@@ -314,7 +315,7 @@ footer ul{list-style:none;display:grid;gap:8px}footer a{color:#ddd6ff}
 </div>
 <span id="certificates"></span>
 <h3 style="margin-top:30px">شهادات مقدمة من مرتضى / Certificates as submitted by Mortada</h3>
-<p class="note" style="margin-top:8px">هذه الوثائق مقدمة من مرتضى نفسه ولم تتحقق الشبكة منها بشكل مستقل. / These documents were submitted by Mortada himself; the network has not independently verified them.</p>
+<p class="cert-disclaimer">وثائق مقدمة من مرتضى — لم تتحقق منها الشبكة بشكل مستقل · Submitted by Mortada; not independently verified</p>
 <p class="note" style="margin-top:6px">10 documents in total are distributed across the network publications, pending verification; this publication carries 3 of them below. None is claimed as verified. / عشر وثائق إجمالاً موزّعة على منشورات الشبكة بانتظار التحقق، منها 3 في هذه الصفحة، ولا يُدّعى أن أيّاً منها موثّقة.</p>
 <div class="cert-grid" id="certGrid"></div>
 <p style="margin-top:16px;color:var(--mut);font-size:.92rem" data-i18n="certCross"></p>
@@ -734,7 +735,7 @@ function renderCerts(){
  $("#certGrid").innerHTML=CERTS.map((c,i)=>`<figure class="cert" onclick="openCert(${i})" tabindex="0" role="button" aria-label="${esc(c.title)}">
  <img src="${c.img}" alt="${esc(c.title)} — ${esc(c.date)}" loading="lazy">
  <figcaption><b>${esc(c.title)} — ${esc(c.date)}</b><span class="unv">${t("submitted")}</span></figcaption></figure>`).join("")}
-window.openCert=i=>{const c=CERTS[i];$("#lightboxBody").innerHTML=`<img src="${c.img}" alt="${esc(c.title)}"><figcaption><strong>${esc(c.title)} — ${esc(c.date)}</strong><br><span style="color:var(--gold)">${t("submitted")}</span><br>هذه الوثائق مقدمة من مرتضى نفسه ولم تتحقق الشبكة منها بشكل مستقل. / These documents were submitted by Mortada himself; the network has not independently verified them.</figcaption>`;$("#lightbox").classList.add("open")};
+window.openCert=i=>{const c=CERTS[i];$("#lightboxBody").innerHTML=`<img src="${c.img}" alt="${esc(c.title)}"><figcaption><strong>${esc(c.title)} — ${esc(c.date)}</strong><br><span style="color:#8fa3bf;opacity:.85;font-size:.78rem">${t("submitted")}</span><br>هذه الوثائق مقدمة من مرتضى نفسه ولم تتحقق الشبكة منها بشكل مستقل. / These documents were submitted by Mortada himself; the network has not independently verified them.</figcaption>`;$("#lightbox").classList.add("open")};
 function renderLibrary(){
  const row=b=>`<div style="display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:9px 0"><div><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.title)}</a><div class="meta"><span>${esc(b.source||"")}</span><span>${fmtDate(b.date)}</span></div></div></div>`;
  $("#bookmarkList").innerHTML=bookmarks.length?bookmarks.map(row).join(""):`<p style="color:var(--mut)">${t("empty")}</p>`;
