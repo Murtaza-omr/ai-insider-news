@@ -1067,5 +1067,87 @@ else{loop();
 <!-- MZ-SERVICES-2026-12-23 FCM: button appears only when firebase-config.js is filled -->
 <script src="firebase-config.js"></script>
 <script src="notifications.js"></script>
+<!-- MZ-ANIM-PACK v2: Three.js + Anime.js + Color.js + Flubber + Matter.js + Popmotion (Mortada 2026-12-31, @halfxai list; all MIT) -->
+<script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/matter-js@0.19.0/build/matter.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/flubber@0.3.0/build/flubber.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/popmotion@11.0.5/dist/popmotion.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/colorjs.io@0.5.2/dist/color.global.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>
+<style>
+.mz2-stage{position:relative;height:150px;margin:14px 0 4px;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 14px 34px rgba(0,0,0,.25)}
+.mz2-stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.mz2-blob{position:absolute;inset-inline-start:14px;top:14px;width:92px;height:92px;filter:drop-shadow(0 10px 22px rgba(0,0,0,.35))}
+.mz2-three{position:absolute;inset-inline-end:6px;top:6px;width:138px;height:138px}
+.mz2-tag{position:absolute;bottom:10px;inset-inline-start:14px;z-index:3;font-weight:900;font-size:13px;color:#fff;text-shadow:0 2px 10px #000a;background:rgba(0,0,0,.28);padding:5px 12px;border-radius:999px;backdrop-filter:blur(8px)}
+.mz2-orbs{position:absolute;inset:0;z-index:1}
+@media (prefers-reduced-motion:reduce){.mz2-stage{display:none}}
+</style>
+<script>
+(function(){if(window.__mzPack2)return;window.__mzPack2=1;
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;if(reduced)return;
+function ready(fn){document.readyState!=='loading'?fn():addEventListener('DOMContentLoaded',fn)}
+function waitLibs(cb,tries){tries=tries||0;var ok=window.anime&&window.Matter&&window.flubber;if(ok||tries>10)return cb(!!ok);setTimeout(function(){waitLibs(cb,tries+1)},150)}
+ready(function(){waitLibs(function(){
+ var host=document.querySelector('.mz-hero')||document.querySelector('.hero')||document.querySelector('main')||document.querySelector('header')||document.body;
+ var stage=document.createElement('div');stage.className='mz2-stage';stage.setAttribute('aria-hidden','true');
+ stage.innerHTML='<canvas class="mz2-orbs"></canvas>'+
+  '<svg class="mz2-blob" viewBox="0 0 100 100"><defs><linearGradient id="mz2g" x1="0" y1="0" x2="1" y2="1"><stop id="mz2s1" offset="0" stop-color="#22d3ee"/><stop id="mz2s2" offset="1" stop-color="#e11d48"/></linearGradient></defs><path id="mz2path" fill="url(#mz2g)" stroke="rgba(255,255,255,.7)" stroke-width="1.5" d="M50,5 L95,50 L50,95 L5,50 Z"/></svg>'+
+  '<canvas class="mz2-three"></canvas><span class="mz2-tag">✨ فيزياء + تحوّل + 3D حي</span>';
+ if(host===document.body)document.body.prepend(stage);else if(host.classList&&(host.classList.contains('mz-hero')||host.classList.contains('hero')||host.tagName==='MAIN'))host.prepend(stage);else if(host.nextSibling)host.parentNode.insertBefore(stage,host.nextSibling);else host.parentNode.appendChild(stage);
+ var W=stage.clientWidth||360,H=150;
+ /* Flubber morph: diamond -> star -> blob -> circle loop */
+ var path=document.getElementById('mz2path');
+ var shapes=["M50,5 L95,50 L50,95 L5,50 Z",
+  "M50,2 L61,38 L98,38 L68,60 L79,96 L50,74 L21,96 L32,60 L2,38 L39,38 Z",
+  "M50,8 C78,4 96,28 92,55 C88,84 68,96 46,93 C22,90 6,72 9,46 C12,22 28,11 50,8 Z"];
+ if(window.flubber){var si=0;(function morph(){var from=shapes[si%3],to=shapes[(si+1)%3];si++;
+   var interp=flubber.interpolate(from,to,{maxSegmentLength:4});var o={t:0};
+   if(window.anime){anime({targets:o,t:1,duration:1600,easing:'easeInOutQuad',update:function(){path.setAttribute('d',interp(o.t))},complete:morph})}
+   else{var t0=performance.now();(function step(n){var t=Math.min(1,(n-t0)/1600);path.setAttribute('d',interp(t));t<1?requestAnimationFrame(step):morph()})(t0)}
+  })()}
+ /* Color.js dynamic OKLCH gradient (fallback hsl) */
+ var s1=document.getElementById('mz2s1'),s2=document.getElementById('mz2s2'),hue=190;
+ setInterval(function(){hue=(hue+4)%360;var c1,c2;
+  try{if(window.Color){c1=new Color('oklch',[0.78,0.16,hue]).to('srgb').toString();c2=new Color('oklch',[0.62,0.22,(hue+130)%360]).to('srgb').toString()}}catch(e){}
+  s1.setAttribute('stop-color',c1||('hsl('+hue+',90%,62%)'));s2.setAttribute('stop-color',c2||('hsl('+((hue+130)%360)+',90%,58%)'));
+ },120);
+ /* Matter.js physics orbs bouncing inside stage, tap to burst */
+ var cv=stage.querySelector('.mz2-orbs');cv.width=W*2;cv.height=H*2;var ctx=cv.getContext('2d');ctx.scale(2,2);
+ var orbs=[];for(var i=0;i<16;i++)orbs.push({x:20+Math.random()*(W-40),y:Math.random()*70,r:6+Math.random()*10,vx:(Math.random()-.5)*3,vy:Math.random()*2,c:'hsla('+((i*47)%360)+',95%,65%,.85)'});
+ var engine=null,bodies=[];
+ if(window.Matter){engine=Matter.Engine.create();engine.gravity.y=0.55;
+  var walls=[Matter.Bodies.rectangle(W/2,H+12,W,24,{isStatic:true}),Matter.Bodies.rectangle(-12,H/2,24,H*2,{isStatic:true}),Matter.Bodies.rectangle(W+12,H/2,24,H*2,{isStatic:true})];
+  bodies=orbs.map(function(o){return Matter.Bodies.circle(o.x,o.y,o.r,{restitution:.92,frictionAir:.008})});
+  Matter.Composite.add(engine.world,walls.concat(bodies));}
+ stage.addEventListener('pointerdown',function(e){var r=stage.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+  bodies.forEach(function(b){var dx=b.position.x-x,dy=b.position.y-y,d=Math.max(24,Math.hypot(dx,dy));Matter.Body.applyForce(b,b.position,{x:dx/d*0.012*b.mass,y:dy/d*0.012*b.mass-0.004})});
+  orbs.forEach(function(o){var dx=o.x-x,dy=o.y-y,d=Math.max(24,Math.hypot(dx,dy));o.vx+=dx/d*5;o.vy+=dy/d*5-2});
+  if(navigator.vibrate)navigator.vibrate(18)});
+ (function draw(){ctx.clearRect(0,0,W,H);
+  if(engine){Matter.Engine.update(engine,1000/60);bodies.forEach(function(b,i){var o=orbs[i];o.x=b.position.x;o.y=b.position.y})}
+  else orbs.forEach(function(o){o.vy+=0.14;o.x+=o.vx;o.y+=o.vy;if(o.y>H-o.r){o.y=H-o.r;o.vy*=-0.88}if(o.x<o.r||o.x>W-o.r)o.vx*=-0.92});
+  orbs.forEach(function(o){var g=ctx.createRadialGradient(o.x-o.r*.35,o.y-o.r*.35,1,o.x,o.y,o.r);g.addColorStop(0,'rgba(255,255,255,.95)');g.addColorStop(.35,o.c);g.addColorStop(1,'rgba(0,0,0,.12)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(o.x,o.y,o.r,0,7);ctx.fill()});
+  requestAnimationFrame(draw)})();
+ /* Three.js rotating wireframe torus knot */
+ try{if(window.THREE){var tc=stage.querySelector('.mz2-three');
+  var renderer=new THREE.WebGLRenderer({canvas:tc,alpha:true,antialias:true});renderer.setPixelRatio(Math.min(2,devicePixelRatio||1));renderer.setSize(138,138,false);
+  var scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(45,1,.1,100);cam.position.z=5.2;
+  var knot=new THREE.Mesh(new THREE.TorusKnotGeometry(1.15,.34,140,18),new THREE.MeshStandardMaterial({color:0x22d3ee,metalness:.65,roughness:.25,flatShading:true}));
+  var wire=new THREE.Mesh(new THREE.IcosahedronGeometry(1.75,1),new THREE.MeshBasicMaterial({color:0xfda4af,wireframe:true,transparent:true,opacity:.5}));
+  scene.add(knot,wire);scene.add(new THREE.AmbientLight(0xffffff,.7));
+  var pl=new THREE.PointLight(0xff5577,60);pl.position.set(3,3,4);scene.add(pl);
+  var pl2=new THREE.PointLight(0x22d3ee,50);pl2.position.set(-3,-2,3);scene.add(pl2);
+  (function spin(t){knot.rotation.x=t/1400;knot.rotation.y=t/950;wire.rotation.y=-t/1800;wire.rotation.z=t/2400;renderer.render(scene,cam);requestAnimationFrame(spin)})(0);
+ }}catch(e){}
+ /* Anime.js staggered entrance + Popmotion spring press */
+ if(window.anime){anime({targets:'.card,.mz-hero h2,.mz-badge',translateY:[26,0],opacity:[0,1],delay:anime.stagger(90),duration:850,easing:'easeOutElastic(1,.65)'})}
+ document.addEventListener('pointerdown',function(e){var el=e.target.closest('button,.card,a');if(!el)return;
+  if(window.popmotion&&popmotion.animate){popmotion.animate({from:0.92,to:1,type:'spring',stiffness:520,damping:13,onUpdate:function(v){el.style.transform='scale('+v+')'},onComplete:function(){el.style.transform=''}})}
+ },true);
+})})})();
+</script>
+<!-- /MZ-ANIM-PACK v2 -->
+
 </body>
 </html>
